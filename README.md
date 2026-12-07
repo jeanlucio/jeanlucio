@@ -19,6 +19,17 @@ Computer Science Teacher · Moodle Plugin Developer
 
 ---
 
+## Player Card / Ficha do Jogador
+
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/jeanlucio/jeanlucio/output/rpg-card-dark.svg" />
+    <img src="https://raw.githubusercontent.com/jeanlucio/jeanlucio/output/rpg-card.svg" alt="RPG character card: level, XP and achievements / Ficha RPG: nível, XP e conquistas" width="100%" />
+  </picture>
+</div>
+
+---
+
 ## Languages and Tools / Linguagens e Ferramentas
 
 <p>
@@ -43,6 +54,13 @@ Computer Science Teacher · Moodle Plugin Developer
     alt="GitHub Streak"
     height="160"
   />
+</div>
+
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/jeanlucio/jeanlucio/output/pacman-contribution-graph-dark.svg" />
+    <img src="https://raw.githubusercontent.com/jeanlucio/jeanlucio/output/pacman-contribution-graph.svg" alt="Pac-Man eating my contribution graph / Pac-Man comendo meu gráfico de contribuições" width="100%" />
+  </picture>
 </div>
 
 ---
